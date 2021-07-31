@@ -1,3 +1,3 @@
 Welcome to the spring-minimum-cqrs-sample wiki!
-* paralell
-* some lambda
+* [task1] paralell
+* [task2] some lambda
